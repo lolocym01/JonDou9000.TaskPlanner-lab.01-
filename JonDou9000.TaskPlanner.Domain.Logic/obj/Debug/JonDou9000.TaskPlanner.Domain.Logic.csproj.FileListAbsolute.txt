@@ -1,0 +1,18 @@
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Logic.dll
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Logic.pdb
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Models.dll
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Models.pdb
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.csproj.AssemblyReference.cache
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.csproj.CoreCompileInputs.cache
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.csproj.CopyComplete
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.dll
+E:\Навчання\.NET\JonDou9000.TaskPlanner\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.pdb
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Logic.dll
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Logic.pdb
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Models.dll
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\bin\Debug\JonDou9000.TaskPlanner.Domain.Models.pdb
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.csproj.AssemblyReference.cache
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.csproj.CoreCompileInputs.cache
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.csproj.CopyComplete
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.dll
+C:\Users\Maxon\Desktop\Унік\3 курс\.NET\JonDou9000.TaskPlanner (lab.01)\JonDou9000.TaskPlanner.Domain.Logic\obj\Debug\JonDou9000.TaskPlanner.Domain.Logic.pdb
